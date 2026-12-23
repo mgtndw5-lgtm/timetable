@@ -1,0 +1,163 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  background: #10191d;
+  color: #f0f2f5;
+  font-synthesis: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(circle at 15% 15%, rgba(34, 178, 166, 0.18), transparent 32rem),
+    #10191d;
+}
+
+.portfolio-back {
+  position: fixed;
+  top: 1rem;
+  left: 1rem;
+  z-index: 20;
+  display: grid;
+  width: 2.5rem;
+  height: 2.5rem;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 50%;
+  background: rgba(26, 35, 41, 0.92);
+  color: #9adfd8;
+  font-size: 1.5rem;
+  line-height: 1;
+  text-decoration: none;
+  transition: background 160ms ease, color 160ms ease;
+}
+
+.portfolio-back:hover {
+  background: #24353a;
+  color: #fff;
+}
+
+button {
+  font: inherit;
+}
+
+.calculator-page {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  padding: 2rem 1rem;
+}
+
+
+.calculator {
+  width: min(100%, 26rem);
+  padding: 1.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 1.5rem;
+  background: rgba(26, 35, 41, 0.9);
+  box-shadow: 0 2rem 5rem rgba(0, 0, 0, 0.3);
+}
+
+.calculator-heading h1 {
+  margin: 0.5rem 0;
+  font-size: clamp(1.5rem, 5vw, 2rem);
+}
+
+.calculator-heading p:last-child {
+  margin: 0;
+  color: #aab8bf;
+}
+
+.eyebrow {
+  margin: 0;
+  color: #f5a623;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+}
+
+.display {
+  display: flex;
+  min-height: 5.5rem;
+  align-items: end;
+  justify-content: end;
+  overflow: hidden;
+  margin: 1.5rem 0;
+  padding: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 1rem;
+  background: #0c1317;
+  color: #fff;
+  font-size: clamp(2rem, 8vw, 3rem);
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.65rem;
+}
+
+.key {
+  min-height: 3.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 1rem;
+  background: #202b31;
+  color: #f0f2f5;
+  cursor: pointer;
+  font-size: 1.15rem;
+  transition:
+    background 150ms ease,
+    transform 150ms ease;
+}
+
+.key:hover {
+  background: #2b3b43;
+}
+
+.key:active {
+  transform: scale(0.96);
+}
+
+.key:focus-visible {
+  outline: 2px solid #22b2a6;
+  outline-offset: 2px;
+}
+
+.key-muted {
+  color: #b5c3c8;
+}
+
+.key-operator {
+  color: #9adfd8;
+}
+
+.key-equals {
+  grid-row: span 2;
+  background: #22b2a6;
+  color: #071413;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.key-equals:hover {
+  background: #48c8bc;
+}
+
+.key-zero {
+  grid-column: span 2;
+}
+
+.keyboard-hint {
+  margin: 1rem 0 0;
+  color: #82939b;
+  font-size: 0.8rem;
+  text-align: center;
+}

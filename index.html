@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A simple responsive calculator with keyboard support."
+    />
+    <title>Simple Calculator</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script type="module" src="./script.js"></script>
+  </head>
+  <body>
+    <a
+      class="portfolio-back"
+      href="/"
+      target="_top"
+      aria-label="Back to portfolio"
+      title="Back to portfolio"
+    >
+      <span aria-hidden="true">&larr;</span>
+    </a>
+    <main class="calculator-page">
+      <section class="calculator" aria-labelledby="calculator-title">
+        <header class="calculator-heading">
+          <p class="eyebrow">PROJECT 01 / UTILITY</p>
+          <h1 id="calculator-title">Simple Calculator</h1>
+          <p>Everyday arithmetic, with keyboard support.</p>
+        </header>
+        <output class="display" id="display" aria-live="polite">0</output>
+        <div class="keypad" id="keypad" aria-label="Calculator keypad">
+          <button class="key key-muted" data-action="clear" type="button">AC</button>
+          <button class="key key-muted" data-action="delete" type="button">DEL</button>
+          <button class="key key-operator" data-value="/" type="button">/</button>
+          <button class="key key-operator" data-value="*" type="button">x</button>
+          <button class="key" data-value="7" type="button">7</button>
+          <button class="key" data-value="8" type="button">8</button>
+          <button class="key" data-value="9" type="button">9</button>
+          <button class="key key-operator" data-value="-" type="button">-</button>
+          <button class="key" data-value="4" type="button">4</button>
+          <button class="key" data-value="5" type="button">5</button>
+          <button class="key" data-value="6" type="button">6</button>
+          <button class="key key-operator" data-value="+" type="button">+</button>
+          <button class="key" data-value="1" type="button">1</button>
+          <button class="key" data-value="2" type="button">2</button>
+          <button class="key" data-value="3" type="button">3</button>
+          <button class="key key-equals" data-action="equals" type="button">=</button>
+          <button class="key key-zero" data-value="0" type="button">0</button>
+          <button class="key" data-value="." type="button">.</button>
+        </div>
+        <p class="keyboard-hint">Use your keyboard or tap the buttons.</p>
+      </section>
+    </main>
+  </body>
+</html>
